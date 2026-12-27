@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/taolaadminshopok1/VNIAC-PLUGIN"><img src="assets/proj-1.svg" width="49.2%" alt="VNIAC / BakiVF" /></a>
-  <a href="https://github.com/taolaadminshopok1?tab=repositories"><img src="assets/proj-2.svg" width="49.2%" alt="TITANBOOSTER and HyperX" /></a>
+  <a href="https://github.com/taolaadminshopok1/VNIAC-PLUGIN"><img src="assets/proj-1.svg" width="49.2%" alt="VNIAC" /></a>
+  <a href="https://github.com/taolaadminshopok1?tab=repositories"><img src="assets/proj-2.svg" width="49.2%" alt="HyperX" /></a>
 </p>
 
 <p align="center">
