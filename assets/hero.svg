@@ -1,169 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="BakiCode profile header">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" role="img" aria-label="BakiCode">
   <style><![CDATA[
     @keyframes heroSheen {
-  0%, 16% { transform: translateX(-260px); opacity: 0; }
-  24% { opacity: 1; }
-  62% { transform: translateX(960px); opacity: 1; }
-  72%, 100% { transform: translateX(960px); opacity: 0; }
-}
-    @keyframes orbitCW {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+      0%, 20% { transform: translateX(-260px); opacity: 0; }
+      28% { opacity: 1; }
+      62% { transform: translateX(960px); opacity: 1; }
+      70%, 100% { transform: translateX(960px); opacity: 0; }
     }
-    @keyframes orbitCCW {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
+    @keyframes bcMetal {
+      0%, 20% { transform: translateX(-120px); opacity: 0; }
+      28% { opacity: 1; }
+      62% { transform: translateX(180px); opacity: 1; }
+      70%, 100% { transform: translateX(180px); opacity: 0; }
     }
-    @keyframes oscFlow {
+    @keyframes heroOsc {
       from { stroke-dashoffset: 0; }
       to { stroke-dashoffset: -120; }
     }
-    @keyframes oscDrift {
+    @keyframes heroEcho {
       from { stroke-dashoffset: 0; }
-      to { stroke-dashoffset: 96; }
+      to { stroke-dashoffset: 90; }
     }
-    @keyframes onlinePulse {
-      0%, 100% { transform: scale(0.95); opacity: 0.72; }
-      50% { transform: scale(1.65); opacity: 0; }
+    @keyframes haloBreath {
+      0%, 100% { transform: scale(0.92); opacity: 0.75; }
+      50% { transform: scale(1.45); opacity: 0.12; }
     }
-    .hero-sheen { animation: heroSheen 8.2s ease-in-out infinite; }
-    .orbit-cw { animation: orbitCW 24s linear infinite; }
-    .orbit-ccw { animation: orbitCCW 36s linear infinite; }
-    .osc-main { stroke-dasharray: 42 18; animation: oscFlow 3.4s linear infinite; }
-    .osc-ghost { stroke-dasharray: 12 20; animation: oscDrift 6s linear infinite; }
-    .online-ring { animation: onlinePulse 2.8s ease-out infinite; }
+    .hero-sheen { transform-box: fill-box; transform-origin: center; animation: heroSheen 9s ease-in-out infinite; }
+    .bc-sheen { transform-box: fill-box; transform-origin: center; animation: bcMetal 7.5s ease-in-out infinite 1.2s; }
+    .osc-flow { stroke-dasharray: 84 36; transform-box: fill-box; transform-origin: center; animation: heroOsc 3.2s linear infinite; }
+    .osc-echo { stroke-dasharray: 18 24; transform-box: fill-box; transform-origin: center; animation: heroEcho 5.8s linear infinite; }
+    .dot-halo { transform-box: fill-box; transform-origin: center; animation: haloBreath 2.4s ease-in-out infinite; }
   ]]></style>
   <defs>
     
-    <linearGradient id="hero-surface" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0E1015"/>
-      <stop offset="100%" stop-color="#12151C"/>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="100%" stop-color="#08090C"/>
     </linearGradient>
-    <linearGradient id="hero-specular" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    <linearGradient id="hero-border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B404D"/>
+      <stop offset="35%" stop-color="#1C1F26"/>
+      <stop offset="100%" stop-color="#14161B"/>
     </linearGradient>
+    <radialGradient id="hero-spot" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="hero-sheen-grad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.055"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="hero-tile-sheen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="hero-streak-glass" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1D2230"/>
-      <stop offset="100%" stop-color="#141822"/>
-    </linearGradient>
-    <linearGradient id="hero-streak-border" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.07"/>
     </linearGradient>
     <clipPath id="hero-clip">
-      <rect x="0.5" y="0.5" width="839" height="219" rx="20"/>
+      <rect x="0.5" y="0.5" width="839" height="217" rx="12"/>
     </clipPath>
-    
-    <radialGradient id="hero-spot" cx="78%" cy="38%" r="46%" fx="78%" fy="38%">
-      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.065"/>
-      <stop offset="60%" stop-color="#E2E8F0" stop-opacity="0.018"/>
-      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0"/>
-    </radialGradient>
-    
-    <pattern id="hero-dots" x="0" y="0" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.95" fill="#646D7E"/>
+    <pattern id="hero-dots" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.9" fill="#1C2029"/>
     </pattern>
-    <radialGradient id="hero-dots-fade" cx="84%" cy="32%" r="48%" fx="84%" fy="32%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52"/>
-      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </radialGradient>
-    <mask id="hero-dots-mask">
-      <rect x="0" y="0" width="840" height="220" fill="url(#hero-dots-fade)"/>
-    </mask>
-    <linearGradient id="hero-osc-grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4B5568" stop-opacity="0.2"/>
-      <stop offset="22%" stop-color="#8B95A8" stop-opacity="0.85"/>
-      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#4B5568" stop-opacity="0.1"/>
+    <linearGradient id="hero-dot-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
     </linearGradient>
-    <radialGradient id="hero-avatar-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.09"/>
-      <stop offset="65%" stop-color="#E2E8F0" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0"/>
-    </radialGradient>
+    <mask id="hero-dot-mask">
+      <rect x="370" y="34" width="470" height="184" fill="url(#hero-dot-fade)"/>
+    </mask>
+    <linearGradient id="hero-osc-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4B5263" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#8E96A8" stop-opacity="0.8"/>
+      <stop offset="52%" stop-color="#FAFAFA" stop-opacity="0.95"/>
+      <stop offset="80%" stop-color="#8E96A8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#4B5263" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hero-wire-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFAFA"/>
+      <stop offset="52%" stop-color="#8E96A8"/>
+      <stop offset="100%" stop-color="#3B404D"/>
+    </linearGradient>
+    <linearGradient id="hero-bc-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hero-bc-clip">
+      <rect x="606" y="84" width="112" height="84" rx="8"/>
+    </clipPath>
   </defs>
-
-  <rect x="0.5" y="0.5" width="839" height="219" rx="20" fill="url(#hero-surface)"/>
-  <g clip-path="url(#hero-clip)">
-    <rect x="0" y="0" width="840" height="220" fill="url(#hero-spot)"/>
-    <rect x="0" y="0" width="840" height="220" fill="url(#hero-dots)" mask="url(#hero-dots-mask)"/>
-  </g>
-  <g clip-path="url(#hero-clip)">
-    <g class="hero-sheen">
-      <polygon points="0,0 235,0 136,220 -99,220" fill="url(#hero-sheen-grad)"/>
-    </g>
-  </g>
-  <rect x="0.5" y="0.5" width="839" height="219" rx="20" fill="none" stroke="url(#hero-specular)" stroke-width="1"/>
-
-  <line x1="34" y1="44" x2="48" y2="44" stroke="#E2E8F0" stroke-width="1.2" stroke-opacity="0.6"/>
-  <text x="56" y="47.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="2" fill="#646D7E">BAKICODE // MADOEZ</text>
-  <text x="34" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.1" fill="#FAFAFA">BakiCode</text>
-  <text x="34" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="400" fill="#A1A8B8">Packet-Level Anti-Cheat · Windows Performance Tooling · Game Systems</text>
-
-  <line x1="34" y1="143" x2="520" y2="143" stroke="#262B36" stroke-width="1"/>
-  <path d="M34.0,143.00 L39.1,144.22 L44.1,145.26 L49.2,145.96 L54.3,146.20 L59.3,145.96 L64.4,145.26 L69.4,144.22 L74.5,143.00 L79.6,141.78 L84.6,140.74 L89.7,140.04 L94.8,139.80 L99.8,140.04 L104.9,140.74 L109.9,141.78 L115.0,143.00 L120.1,144.22 L125.1,145.26 L130.2,145.96 L135.3,146.20 L140.3,145.96 L145.4,145.26 L150.4,144.22 L155.5,143.00 L160.6,141.78 L165.6,140.74 L170.7,140.04 L175.8,139.80 L180.8,140.04 L185.9,140.74 L190.9,141.78 L196.0,143.00 L201.1,144.22 L206.1,145.26 L211.2,145.96 L216.3,146.20 L221.3,145.96 L226.4,145.26 L231.4,144.22 L236.5,143.00 L241.6,141.78 L246.6,140.74 L251.7,140.04 L256.8,139.80 L261.8,140.04 L266.9,140.74 L271.9,141.78 L277.0,143.00 L282.1,144.22 L287.1,145.26 L292.2,145.96 L297.3,146.20 L302.3,145.96 L307.4,145.26 L312.4,144.22 L317.5,143.00 L322.6,141.78 L327.6,140.74 L332.7,140.04 L337.8,139.80 L342.8,140.04 L347.9,140.74 L352.9,141.78 L358.0,143.00 L363.1,144.22 L368.1,145.26 L373.2,145.96 L378.3,146.20 L383.3,145.96 L388.4,145.26 L393.4,144.22 L398.5,143.00 L403.6,141.78 L408.6,140.74 L413.7,140.04 L418.8,139.80 L423.8,140.04 L428.9,140.74 L433.9,141.78 L439.0,143.00 L444.1,144.22 L449.1,145.26 L454.2,145.96 L459.3,146.20 L464.3,145.96 L469.4,145.26 L474.4,144.22 L479.5,143.00 L484.6,141.78 L489.6,140.74 L494.7,140.04 L499.8,139.80 L504.8,140.04 L509.9,140.74 L514.9,141.78 L520.0,143.00" fill="none" stroke="#4B5568" stroke-width="0.9" stroke-opacity="0.45" class="osc-ghost"/>
-  <path d="M34.0,143.00 L37.5,143.14 L40.9,143.43 L44.4,143.72 L47.9,143.91 L51.4,143.95 L54.8,143.85 L58.3,143.70 L61.8,143.54 L65.2,143.39 L68.7,143.20 L72.2,142.88 L75.7,142.37 L79.1,141.69 L82.6,140.95 L86.1,140.35 L89.5,140.12 L93.0,140.39 L96.5,141.18 L100.0,142.33 L103.4,143.59 L106.9,144.66 L110.4,145.37 L113.8,145.66 L117.3,145.63 L120.8,145.45 L124.3,145.29 L127.7,145.19 L131.2,145.05 L134.7,144.70 L138.1,143.96 L141.6,142.75 L145.1,141.21 L148.6,139.64 L152.0,138.42 L155.5,137.91 L159.0,138.27 L162.4,139.40 L165.9,141.02 L169.4,142.72 L172.9,144.13 L176.3,145.09 L179.8,145.61 L183.3,145.88 L186.7,146.13 L190.2,146.48 L193.7,146.87 L197.2,147.07 L200.6,146.77 L204.1,145.76 L207.6,144.01 L211.0,141.79 L214.5,139.56 L218.0,137.83 L221.5,136.99 L224.9,137.18 L228.4,138.24 L231.9,139.77 L235.3,141.35 L238.8,142.66 L242.3,143.60 L245.8,144.28 L249.2,144.94 L252.7,145.78 L256.2,146.82 L259.6,147.87 L263.1,148.54 L266.6,148.46 L270.1,147.42 L273.5,145.48 L277.0,143.00 L280.5,140.52 L283.9,138.58 L287.4,137.54 L290.9,137.46 L294.4,138.13 L297.8,139.18 L301.3,140.22 L304.8,141.06 L308.2,141.72 L311.7,142.40 L315.2,143.34 L318.7,144.65 L322.1,146.23 L325.6,147.76 L329.1,148.82 L332.5,149.01 L336.0,148.17 L339.5,146.44 L343.0,144.21 L346.4,141.99 L349.9,140.24 L353.4,139.23 L356.8,138.93 L360.3,139.13 L363.8,139.52 L367.3,139.87 L370.7,140.12 L374.2,140.39 L377.7,140.91 L381.1,141.87 L384.6,143.28 L388.1,144.98 L391.6,146.60 L395.0,147.73 L398.5,148.09 L402.0,147.58 L405.4,146.36 L408.9,144.79 L412.4,143.25 L415.9,142.04 L419.3,141.30 L422.8,140.95 L426.3,140.81 L429.7,140.71 L433.2,140.55 L436.7,140.37 L440.2,140.34 L443.6,140.63 L447.1,141.34 L450.6,142.41 L454.0,143.67 L457.5,144.82 L461.0,145.61 L464.5,145.88 L467.9,145.65 L471.4,145.05 L474.9,144.31 L478.3,143.63 L481.8,143.12 L485.3,142.80 L488.8,142.61 L492.2,142.46 L495.7,142.30 L499.2,142.15 L502.6,142.05 L506.1,142.09 L509.6,142.28 L513.1,142.57 L516.5,142.86 L520.0,143.00" fill="none" stroke="url(#hero-osc-grad)" stroke-width="1.4" stroke-linecap="round" class="osc-main"/>
-  <circle cx="520" cy="143" r="2.2" fill="#E2E8F0" fill-opacity="0.7"/>
-  <text x="528" y="146" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" letter-spacing="0.9" fill="#646D7E">PKT</text>
-
   
-  <g>
-    <rect x="34" y="167" width="155" height="28" rx="14" fill="#151821" stroke="#262B36" stroke-width="1"/>
-    <rect x="35" y="168" width="153" height="26" rx="13" fill="url(#hero-tile-sheen)"/>
-    <g transform="translate(45,174.5) scale(0.5417)" fill="none" stroke="#A1A8B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g>
-    <text x="63" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Ho Chi Minh City, VN</text>
-  </g>
-  <g>
-    <rect x="199" y="167" width="134" height="28" rx="14" fill="#151821" stroke="#262B36" stroke-width="1"/>
-    <rect x="200" y="168" width="132" height="26" rx="13" fill="url(#hero-tile-sheen)"/>
-    <g transform="translate(210,174.5) scale(0.5417)" fill="none" stroke="#A1A8B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
-    <text x="228" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Java · Rust · C#</text>
-  </g>
-  <g>
-    <rect x="343" y="167" width="125" height="28" rx="14" fill="#151821" stroke="#262B36" stroke-width="1"/>
-    <rect x="344" y="168" width="123" height="26" rx="13" fill="url(#hero-tile-sheen)"/>
-    <g transform="translate(354,174.5) scale(0.5417)" fill="none" stroke="#A1A8B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></g>
-    <text x="372" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Solo Developer</text>
-  </g>
-
-  <circle cx="716" cy="110" r="94" fill="url(#hero-avatar-glow)"/>
-
-  <g transform="translate(716,110)">
-    <g class="orbit-cw">
-      <circle cx="0" cy="0" r="78" fill="none" stroke="#2A303E" stroke-width="1" stroke-dasharray="14 8 2 8"/>
-      <path d="M 0 -78 A 78 78 0 0 1 55.2 -55.2" fill="none" stroke="#E2E8F0" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"/>
-      <path d="M 0 78 A 78 78 0 0 1 -55.2 55.2" fill="none" stroke="#8B95A8" stroke-opacity="0.45" stroke-width="1.1" stroke-linecap="round"/>
-      <circle cx="78" cy="0" r="2" fill="#E2E8F0"/>
-      <circle cx="-78" cy="0" r="1.5" fill="#4B5568"/>
-    </g>
-    <g class="orbit-ccw">
-      <circle cx="0" cy="0" r="66" fill="none" stroke="#4B5568" stroke-opacity="0.55" stroke-width="0.9" stroke-dasharray="4 10"/>
-      <path d="M -66 0 A 66 66 0 0 1 -22.5 -62" fill="none" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="1.1" stroke-linecap="round"/>
-      <path d="M 66 0 A 66 66 0 0 1 22.5 62" fill="none" stroke="#8B95A8" stroke-opacity="0.4" stroke-width="1.1" stroke-linecap="round"/>
-      <circle cx="0" cy="-66" r="1.6" fill="#E2E8F0"/>
+  <rect x="0.5" y="0.5" width="839" height="217" rx="12" fill="url(#hero-bg)"/>
+  <g clip-path="url(#hero-clip)">
+    <rect x="0" y="0" width="840" height="218" fill="url(#hero-spot)"/>
+    <rect x="0" y="34" width="840" height="184" fill="url(#hero-dots)" mask="url(#hero-dot-mask)"/>
+    <g class="hero-sheen">
+      <polygon points="0,0 202,0 110,218 -92,218" fill="url(#hero-sheen-grad)"/>
     </g>
   </g>
+  <rect x="0.5" y="0.5" width="839" height="217" rx="12" fill="none" stroke="url(#hero-border)" stroke-width="1"/>
 
-  <circle cx="716" cy="110" r="58" fill="#07080A" stroke="#262B36" stroke-width="1"/>
-  <clipPath id="hero-avatar-clip"><circle cx="716" cy="110" r="54"/></clipPath>
-       <image href="data:image/jpeg;base64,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" x="662" y="56" width="108" height="108" preserveAspectRatio="xMidYMid slice" clip-path="url(#hero-avatar-clip)"/>
-  <circle cx="716" cy="110" r="54" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="1" y1="34.5" x2="839" y2="34.5" stroke="#1A1D24" stroke-width="1"/>
+  <text x="24" y="21" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#6B7280">01 // BAKICODE.DEV</text>
+  <text x="420" y="21" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.14em" fill="#4B5563">10.82 N 106.63 E — HO CHI MINH CITY</text>
+  <circle cx="762" cy="17.5" r="5" fill="#22C55E" fill-opacity="0.25" class="dot-halo"/>
+  <circle cx="762" cy="17.5" r="2.5" fill="#22C55E"/>
+  <text x="816" y="21" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#9CA3AF">ONLINE</text>
 
-  <g transform="translate(754,148)">
-    <circle cx="0" cy="0" r="8.5" fill="#0E1015"/>
-    <circle cx="0" cy="0" r="4.5" fill="none" stroke="#E2E8F0" stroke-width="1.2" class="online-ring"/>
-    <circle cx="0" cy="0" r="4.2" fill="#FFFFFF"/>
+  <path d="M10.5,48.0 H17.5 M14.0,44.5 V51.5" fill="none" stroke="#525866" stroke-width="1" stroke-linecap="square"/>
+  <path d="M822.5,48.0 H829.5 M826.0,44.5 V51.5" fill="none" stroke="#525866" stroke-width="1" stroke-linecap="square"/>
+  <path d="M10.5,204.0 H17.5 M14.0,200.5 V207.5" fill="none" stroke="#525866" stroke-width="1" stroke-linecap="square"/>
+  <path d="M822.5,204.0 H829.5 M826.0,200.5 V207.5" fill="none" stroke="#525866" stroke-width="1" stroke-linecap="square"/>
+
+  <text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.035em" fill="#FAFAFA">BakiCode</text>
+  <text x="28" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9CA3AF">Packet-Level Anti-Cheat · Windows Performance Tooling · Game Systems</text>
+  <line x1="28" y1="162" x2="468" y2="162" stroke="#1A1D24" stroke-width="1"/>
+  <text x="28" y="185" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="500" letter-spacing="0.09em" fill="#6B7280">SOLO ENGINEER  //  JAVA · RUST · C# · LOW-LATENCY SYSTEMS</text>
+
+  <g>
+    <line x1="516" y1="126" x2="808" y2="126" stroke="#1A1D24" stroke-width="1"/>
+    <line x1="662" y1="62" x2="662" y2="190" stroke="#161920" stroke-width="1"/>
+    <path d="M512.0,126.00 L514.5,126.23 L517.0,126.74 L519.5,127.40 L522.0,128.15 L524.5,128.89 L527.0,129.57 L529.5,130.13 L532.0,130.52 L534.5,130.74 L537.0,130.79 L539.5,130.68 L542.0,130.44 L544.5,130.12 L547.0,129.73 L549.5,129.32 L552.0,128.90 L554.5,128.45 L557.0,127.98 L559.5,127.44 L562.0,126.80 L564.5,126.02 L567.0,125.08 L569.5,123.95 L572.0,122.64 L574.5,121.19 L577.0,119.64 L579.5,118.07 L582.0,116.60 L584.5,115.32 L587.0,114.34 L589.5,113.77 L592.0,113.67 L594.5,114.10 L597.0,115.07 L599.5,116.53 L602.0,118.43 L604.5,120.67 L607.0,123.12 L609.5,125.64 L612.0,128.09 L614.5,130.36 L617.0,132.34 L619.5,133.96 L622.0,135.19 L624.5,136.02 L627.0,136.49 L629.5,136.66 L632.0,136.61 L634.5,136.40 L637.0,136.11 L639.5,135.79 L642.0,135.47 L644.5,135.15 L647.0,134.80 L649.5,134.37 L652.0,133.79 L654.5,133.00 L657.0,131.94 L659.5,130.55 L662.0,128.82 L664.5,126.78 L667.0,124.47 L669.5,121.98 L672.0,119.44 L674.5,116.97 L677.0,114.74 L679.5,112.87 L682.0,111.50 L684.5,110.70 L687.0,110.53 L689.5,110.99 L692.0,112.05 L694.5,113.62 L697.0,115.59 L699.5,117.83 L702.0,120.19 L704.5,122.54 L707.0,124.76 L709.5,126.75 L712.0,128.46 L714.5,129.85 L717.0,130.94 L719.5,131.76 L722.0,132.36 L724.5,132.80 L727.0,133.15 L729.5,133.45 L732.0,133.74 L734.5,134.02 L737.0,134.29 L739.5,134.50 L742.0,134.60 L744.5,134.55 L747.0,134.28 L749.5,133.75 L752.0,132.93 L754.5,131.84 L757.0,130.48 L759.5,128.93 L762.0,127.24 L764.5,125.53 L767.0,123.87 L769.5,122.37 L772.0,121.11 L774.5,120.16 L777.0,119.55 L779.5,119.30 L782.0,119.38 L784.5,119.76 L787.0,120.37 L789.5,121.14 L792.0,122.00 L794.5,122.87 L797.0,123.69 L799.5,124.41 L802.0,125.01 L804.5,125.47 L807.0,125.79 L809.5,125.98 L812.0,126.00" fill="none" stroke="#3F4554" stroke-width="1" stroke-opacity="0.55" class="osc-echo"/>
+    <path d="M512.0,126.00 L514.1,126.45 L516.3,127.41 L518.4,128.60 L520.6,129.82 L522.7,130.89 L524.9,131.66 L527.0,132.06 L529.1,132.11 L531.3,131.84 L533.4,131.35 L535.6,130.73 L537.7,130.05 L539.9,129.33 L542.0,128.56 L544.1,127.64 L546.3,126.49 L548.4,124.99 L550.6,123.09 L552.7,120.81 L554.9,118.23 L557.0,115.56 L559.1,113.06 L561.3,111.04 L563.4,109.79 L565.6,109.57 L567.7,110.51 L569.9,112.61 L572.0,115.76 L574.1,119.68 L576.3,124.03 L578.4,128.40 L580.6,132.44 L582.7,135.83 L584.9,138.39 L587.0,140.06 L589.1,140.92 L591.3,141.14 L593.4,140.92 L595.6,140.49 L597.7,140.00 L599.9,139.50 L602.0,138.95 L604.1,138.19 L606.3,137.02 L608.4,135.21 L610.6,132.58 L612.7,129.05 L614.9,124.69 L617.0,119.71 L619.1,114.49 L621.3,109.49 L623.4,105.20 L625.6,102.08 L627.7,100.48 L629.9,100.59 L632.0,102.39 L634.1,105.68 L636.3,110.10 L638.4,115.17 L640.6,120.41 L642.7,125.36 L644.9,129.70 L647.0,133.23 L649.1,135.92 L651.3,137.90 L653.4,139.35 L655.6,140.53 L657.7,141.62 L659.9,142.74 L662.0,143.87 L664.1,144.87 L666.3,145.48 L668.4,145.40 L670.6,144.33 L672.7,142.05 L674.9,138.49 L677.0,133.74 L679.1,128.07 L681.3,121.90 L683.4,115.77 L685.6,110.23 L687.7,105.77 L689.9,102.76 L692.0,101.40 L694.1,101.70 L696.3,103.46 L698.4,106.36 L700.6,109.97 L702.7,113.86 L704.9,117.67 L707.0,121.12 L709.1,124.10 L711.3,126.60 L713.4,128.76 L715.6,130.75 L717.7,132.76 L719.9,134.90 L722.0,137.21 L724.1,139.61 L726.3,141.89 L728.4,143.77 L730.6,144.95 L732.7,145.15 L734.9,144.19 L737.0,142.00 L739.1,138.68 L741.3,134.48 L743.4,129.75 L745.6,124.92 L747.7,120.41 L749.9,116.60 L752.0,113.76 L754.1,112.01 L756.3,111.35 L758.4,111.64 L760.6,112.65 L762.7,114.12 L764.9,115.80 L767.0,117.47 L769.1,119.01 L771.3,120.39 L773.4,121.63 L775.6,122.83 L777.7,124.07 L779.9,125.43 L782.0,126.94 L784.1,128.54 L786.3,130.15 L788.4,131.61 L790.6,132.75 L792.7,133.44 L794.9,133.59 L797.0,133.16 L799.1,132.23 L801.3,130.94 L803.4,129.47 L805.6,128.04 L807.7,126.86 L809.9,126.10 L812.0,126.00" fill="none" stroke="url(#hero-osc-g)" stroke-width="1.35" stroke-linecap="round" class="osc-flow"/>
+  </g>
+
+  <g>
+    <rect x="606" y="84" width="112" height="84" rx="8" fill="#090A0E" fill-opacity="0.72" stroke="#1F232C" stroke-width="1"/>
+    <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M622 100 H646 L654 108 V118 L646 125 L656 133 V145 L646 153 H622 Z" stroke="url(#hero-wire-g)" stroke-width="1.5"/>
+      <path d="M628 106 H643 L648 111 V116 L643 121 H628 Z M628 129 H644 L650 134 V142 L644 147 H628 Z" stroke="#525866" stroke-width="1"/>
+      <path d="M702 108 L694 100 H674 L666 108 V145 L674 153 H694 L702 145" stroke="url(#hero-wire-g)" stroke-width="1.5"/>
+      <path d="M696 111 L691 106 H677 L672 111 V142 L677 147 H691 L696 142" stroke="#525866" stroke-width="1"/>
+    </g>
+    <g clip-path="url(#hero-bc-clip)">
+      <rect x="592" y="76" width="38" height="100" fill="url(#hero-bc-metal)" transform="skewX(-18)" class="bc-sheen"/>
+    </g>
+    <text x="662" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8" letter-spacing="0.2em" fill="#4B5563">ARCH // REV.04</text>
   </g>
 </svg>

@@ -1,34 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="46" viewBox="0 0 220 46" role="img" aria-label="All Repositories">
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="42" viewBox="0 0 272 42" role="img" aria-label="REPOSITORIES">
   <style><![CDATA[
-    @keyframes btn-reposShim {
-  0%, 16% { transform: translateX(-90px); opacity: 0; }
-  24% { opacity: 1; }
-  62% { transform: translateX(290px); opacity: 1; }
-  72%, 100% { transform: translateX(290px); opacity: 0; }
-}
-    .btn-repos-shim { animation: btn-reposShim 6.4s ease-in-out infinite; animation-delay: 0.4s; }
+    @keyframes btn-reposSheen {
+      0%, 20% { transform: translateX(-90px); opacity: 0; }
+      28% { opacity: 1; }
+      62% { transform: translateX(340px); opacity: 1; }
+      70%, 100% { transform: translateX(340px); opacity: 0; }
+    }
+    .btn-repos-sheen { transform-box: fill-box; transform-origin: center; animation: btn-reposSheen 8s ease-in-out infinite 0.4s; }
   ]]></style>
   <defs>
-    <clipPath id="btn-repos-clip">
-      <rect x="0.5" y="0.5" width="219" height="45" rx="22.5"/>
-    </clipPath>
     <linearGradient id="btn-repos-border" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="35%" stop-color="#E4E4E7"/>
+      <stop offset="100%" stop-color="#D4D4D8"/>
     </linearGradient>
-    <linearGradient id="btn-repos-shim-grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#09090B" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#09090B" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    <linearGradient id="btn-repos-sh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#050507" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#050507" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="btn-repos-clip">
+      <rect x="0.5" y="0.5" width="271" height="41" rx="10"/>
+    </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="219" height="45" rx="22.5" fill="#F4F4F5"/>
+  <rect x="0.5" y="0.5" width="271" height="41" rx="10" fill="#FAFAFA"/>
   <g clip-path="url(#btn-repos-clip)">
-    <g class="btn-repos-shim">
-      <polygon points="0,0 64,0 44,46 -20,46" fill="url(#btn-repos-shim-grad)"/>
+    <g class="btn-repos-sheen">
+      <polygon points="0,0 70,0 50,42 -20,42" fill="url(#btn-repos-sh)"/>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="219" height="45" rx="22.5" fill="none" stroke="url(#btn-repos-border)" stroke-width="1"/>
-  <g transform="translate(51.6,16) scale(0.5833)" fill="none" stroke="#09090B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
-  <text x="73.6" y="27.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#09090B">All Repositories</text>
+  <rect x="0.5" y="0.5" width="271" height="41" rx="10" fill="none" stroke="url(#btn-repos-border)" stroke-width="1"/>
+  <text x="81.6" y="24.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.14em" fill="#050507">REPOSITORIES</text>
+  <g transform="translate(180.4,16.5) scale(0.5938)" fill="none" stroke="#050507" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"><path d="M3.5 12.5L12.5 3.5"/><path d="M6 3.5h6.5V10"/></g>
 </svg>

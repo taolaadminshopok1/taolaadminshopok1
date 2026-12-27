@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="372" height="166" viewBox="0 0 372 166" role="img" aria-label="BakiFs Client">
+  <style><![CDATA[
+    @keyframes nodeTravel {
+      0% { transform: translateX(0px); opacity: 0; }
+      12% { opacity: 1; }
+      82% { transform: translateX(126px); opacity: 1; }
+      94%, 100% { transform: translateX(126px); opacity: 0; }
+    }
+    @keyframes haloBreath { 0%, 100% { transform: scale(0.92); opacity: 0.75; } 50% { transform: scale(1.45); opacity: 0.12; } }
+    .travel-pulse { transform-box: fill-box; transform-origin: center; animation: nodeTravel 3.5s ease-in-out infinite; }
+    .dot-halo { transform-box: fill-box; transform-origin: center; animation: haloBreath 2.4s ease-in-out infinite; }
+  ]]></style>
+  <defs>
+    
+    <linearGradient id="bakifs-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="100%" stop-color="#08090C"/>
+    </linearGradient>
+    <linearGradient id="bakifs-border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B404D"/>
+      <stop offset="35%" stop-color="#1C1F26"/>
+      <stop offset="100%" stop-color="#14161B"/>
+    </linearGradient>
+    <radialGradient id="bakifs-spot" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bakifs-sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bakifs-clip">
+      <rect x="0.5" y="0.5" width="371" height="165" rx="12"/>
+    </clipPath>
+    <linearGradient id="bakifs-trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAFAFA" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FAFAFA" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  
+  <rect x="0.5" y="0.5" width="371" height="165" rx="12" fill="url(#bakifs-bg)"/>
+  <g clip-path="url(#bakifs-clip)">
+    <rect x="0" y="0" width="372" height="166" fill="url(#bakifs-spot)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="371" height="165" rx="12" fill="none" stroke="url(#bakifs-border)" stroke-width="1"/>
+  <line x1="1" y1="36.5" x2="371" y2="36.5" stroke="#1A1D24" stroke-width="1"/>
+  <text x="22" y="22" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#6B7280">03 / CLIENT</text>
+  <rect x="282.0" y="8.5" width="68" height="20" rx="10" fill="#101218" stroke="#1E222B" stroke-width="1"/>
+  <circle cx="293.0" cy="18.5" r="5" fill="#EAB308" fill-opacity="0.25" class="dot-halo"/>
+  <circle cx="293.0" cy="18.5" r="2.5" fill="#EAB308"/>
+  <text x="302.0" y="21.6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.12em" fill="#D4D4D8">IN DEV</text>
+
+  <text x="22" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.025em" fill="#FAFAFA">BakiFs Client</text>
+  <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9CA3AF">Multi-version PvP client</text>
+  <text x="22" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9CA3AF">ecosystem.</text>
+  <text x="22" y="145" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.08em" fill="#6B7280">JAVA · FABRIC</text>
+
+  <line x1="214" y1="74" x2="340" y2="74" stroke="#14161C" stroke-width="1"/>
+  <line x1="214" y1="88" x2="340" y2="88" stroke="#272B36" stroke-width="1.5"/>
+  <g class="travel-pulse">
+    <line x1="194" y1="88" x2="214" y2="88" stroke="url(#bakifs-trail)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="214" cy="88" r="3.2" fill="#FAFAFA"/>
+  </g>
+  <circle cx="214" cy="88" r="5" fill="#090A0D" stroke="#6B7280" stroke-width="1.2"/>
+  <circle cx="214" cy="88" r="1.8" fill="#FAFAFA"/>
+  <circle cx="256" cy="88" r="5" fill="#090A0D" stroke="#6B7280" stroke-width="1.2"/>
+  <circle cx="256" cy="88" r="1.8" fill="#8E96A8"/>
+  <circle cx="298" cy="88" r="5" fill="#090A0D" stroke="#6B7280" stroke-width="1.2"/>
+  <circle cx="298" cy="88" r="1.8" fill="#8E96A8"/>
+  <circle cx="340" cy="88" r="5" fill="#090A0D" stroke="#FAFAFA" stroke-width="1.2"/>
+  <circle cx="340" cy="88" r="1.8" fill="#FAFAFA"/>
+  <text x="277" y="116" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.08em" fill="#9CA3AF">1.8.9 — 1.21.11</text>
+</svg>

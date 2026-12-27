@@ -1,31 +1,11 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="BakiCode profile header" />
-</p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="BakiCode" /></p>
 
-<p align="center">
-  <img src="assets/bento-bio.svg" width="100%" alt="Tech stack and off-duty loadout" />
-</p>
+<p align="center"><a href="https://github.com/taolaadminshopok1/VNIAC-PLUGIN"><img src="assets/proj-vniac.svg" width="59%" alt="VNIAC" /></a>&nbsp;<a href="https://discord.gg/hyperxvn"><img src="assets/proj-hyperx.svg" width="39.5%" alt="HyperX" /></a></p>
 
-<p align="center">
-  <a href="https://github.com/taolaadminshopok1/VNIAC-PLUGIN"><img src="assets/proj-1.svg" width="49.2%" alt="VNIAC" /></a>
-  <a href="https://github.com/taolaadminshopok1?tab=repositories"><img src="assets/proj-2.svg" width="49.2%" alt="HyperX" /></a>
-</p>
+<p align="center"><a href="https://github.com/taolaadminshopok1?tab=repositories"><img src="assets/proj-bakifs.svg" width="44.3%" alt="BakiFs Client" /></a>&nbsp;<a href="https://github.com/taolaadminshopok1/blogin-plugin"><img src="assets/proj-security.svg" width="54.2%" alt="BLOGIN &amp; AntiXag" /></a></p>
 
-<p align="center">
-  <a href="https://github.com/taolaadminshopok1?tab=repositories"><img src="assets/proj-3.svg" width="49.2%" alt="BakiFs Client" /></a>
-  <a href="https://github.com/taolaadminshopok1/blogin-plugin"><img src="assets/proj-4.svg" width="49.2%" alt="BLOGIN and AntiXag" /></a>
-</p>
+<p align="center"><img src="assets/spec-loadout.svg" width="100%" alt="System Stack &amp; Loadout" /></p>
 
-<p align="center">
-  <img src="assets/telemetry.svg" width="100%" alt="GitHub activity telemetry" />
-</p>
+<p align="center"><img src="assets/telemetry.svg" width="100%" alt="GitHub Telemetry" /></p>
 
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="Section divider" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/taolaadminshopok1?tab=repositories"><img src="assets/btn-repos.svg" alt="All Repositories" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/taolaadminshopok1/VNIAC-PLUGIN/releases"><img src="assets/btn-vniac.svg" alt="VNIAC Releases" /></a>
-</p>
+<p align="center"><a href="https://github.com/taolaadminshopok1?tab=repositories"><img src="assets/btn-repos.svg" width="32.3%" alt="Repositories" /></a>&nbsp;<a href="https://discord.gg/hyperxvn"><img src="assets/btn-hyperx.svg" width="32.3%" alt="HyperX Discord" /></a>&nbsp;<a href="https://github.com/taolaadminshopok1/VNIAC-PLUGIN/releases"><img src="assets/btn-vniac.svg" width="32.3%" alt="VNIAC Releases" /></a></p>

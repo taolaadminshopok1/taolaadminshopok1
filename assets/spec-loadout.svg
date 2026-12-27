@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="System stack and loadout">
+  <style><![CDATA[
+    @keyframes eqMove {
+      0%, 100% { transform: scaleY(0.38); }
+      50% { transform: scaleY(1); }
+    }
+    .eq-bar { transform-box: fill-box; transform-origin: center bottom; animation: eqMove 1.6s ease-in-out infinite; }
+    .eq-0 { animation-delay: 0s; }
+    .eq-1 { animation-delay: 0.24s; }
+    .eq-2 { animation-delay: 0.48s; }
+    .eq-3 { animation-delay: 0.14s; }
+    .eq-4 { animation-delay: 0.62s; }
+    .eq-5 { animation-delay: 0.36s; }
+  ]]></style>
+  <defs>
+    
+    <linearGradient id="specL-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="100%" stop-color="#08090C"/>
+    </linearGradient>
+    <linearGradient id="specL-border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B404D"/>
+      <stop offset="35%" stop-color="#1C1F26"/>
+      <stop offset="100%" stop-color="#14161B"/>
+    </linearGradient>
+    <radialGradient id="specL-spot" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="specL-sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="specL-clip">
+      <rect x="0.5" y="0.5" width="413" height="175" rx="12"/>
+    </clipPath>
+    
+    <linearGradient id="specR-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="100%" stop-color="#08090C"/>
+    </linearGradient>
+    <linearGradient id="specR-border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B404D"/>
+      <stop offset="35%" stop-color="#1C1F26"/>
+      <stop offset="100%" stop-color="#14161B"/>
+    </linearGradient>
+    <radialGradient id="specR-spot" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="specR-sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="specR-clip">
+      <rect x="0.5" y="0.5" width="413" height="175" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g>
+    
+  <rect x="0.5" y="0.5" width="413" height="175" rx="12" fill="url(#specL-bg)"/>
+  <g clip-path="url(#specL-clip)">
+    <rect x="0" y="0" width="414" height="176" fill="url(#specL-spot)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="413" height="175" rx="12" fill="none" stroke="url(#specL-border)" stroke-width="1"/>
+    <line x1="1" y1="42.5" x2="413" y2="42.5" stroke="#1A1D24" stroke-width="1"/>
+    <text x="22" y="25" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#6B7280">02 // SPEC</text>
+    <text x="392" y="25" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#FAFAFA">SYSTEM STACK</text>
+    <text x="22" y="74" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="0.14em" fill="#6B7280">CORE</text>
+  <text x="96" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#E5E7EB">Java · Rust · C# · Python · Node.js</text>
+  <line x1="22" y1="92.5" x2="392" y2="92.5" stroke="#1A1D24" stroke-width="1"/>
+  <text x="22" y="116" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="0.14em" fill="#6B7280">ENGINE</text>
+  <text x="96" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#E5E7EB">PacketEvents · Paper API · Tauri · Electron</text>
+  <line x1="22" y1="134.5" x2="392" y2="134.5" stroke="#1A1D24" stroke-width="1"/>
+  <text x="22" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="0.14em" fill="#6B7280">INFRA</text>
+  <text x="96" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#E5E7EB">React · PHP · Linux · GitHub Actions</text>
+  
+  </g>
+
+  <g transform="translate(426,0)">
+    
+  <rect x="0.5" y="0.5" width="413" height="175" rx="12" fill="url(#specR-bg)"/>
+  <g clip-path="url(#specR-clip)">
+    <rect x="0" y="0" width="414" height="176" fill="url(#specR-spot)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="413" height="175" rx="12" fill="none" stroke="url(#specR-border)" stroke-width="1"/>
+    <line x1="1" y1="42.5" x2="413" y2="42.5" stroke="#1A1D24" stroke-width="1"/>
+    <text x="22" y="25" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#6B7280">03 // PROFILE</text>
+    <text x="392" y="25" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#FAFAFA">OFF-DUTY // LOADOUT</text>
+  </g>
+  <text x="448" y="74" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="0.14em" fill="#6B7280">PLAY</text>
+  <text x="522" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#E5E7EB">MC PvP · CS2 · GTA V [SMF] · Delta Force</text>
+  <line x1="448" y1="92.5" x2="818" y2="92.5" stroke="#1A1D24" stroke-width="1"/>
+  <text x="448" y="116" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="0.14em" fill="#6B7280">GEAR</text>
+  <text x="522" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#E5E7EB">RX 6600 · Aula F75 · ATK X1 V2</text>
+  <line x1="448" y1="134.5" x2="818" y2="134.5" stroke="#1A1D24" stroke-width="1"/>
+  <text x="448" y="158" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600" letter-spacing="0.14em" fill="#6B7280">AUDIO</text>
+  <text x="522" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#E5E7EB">V-Pop · Late-Night Builds</text>
+  
+  <rect x="782.0" y="154" width="2.8" height="8" rx="1.4" fill="#8E96A8" class="eq-bar eq-0"/>
+  <rect x="787.2" y="147" width="2.8" height="15" rx="1.4" fill="#FAFAFA" class="eq-bar eq-1"/>
+  <rect x="792.4" y="151" width="2.8" height="11" rx="1.4" fill="#8E96A8" class="eq-bar eq-2"/>
+  <rect x="797.6" y="146" width="2.8" height="16" rx="1.4" fill="#FAFAFA" class="eq-bar eq-3"/>
+  <rect x="802.8" y="153" width="2.8" height="9" rx="1.4" fill="#8E96A8" class="eq-bar eq-4"/>
+  <rect x="808.0" y="149" width="2.8" height="13" rx="1.4" fill="#8E96A8" class="eq-bar eq-5"/>
+</svg>

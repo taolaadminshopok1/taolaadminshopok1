@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="166" viewBox="0 0 456 166" role="img" aria-label="BLOGIN and AntiXag">
+  <style><![CDATA[
+    @keyframes cipherShimmer {
+      0%, 100% { opacity: 0.42; }
+      50% { opacity: 1; }
+    }
+    @keyframes haloBreath { 0%, 100% { transform: scale(0.92); opacity: 0.65; } 50% { transform: scale(1.38); opacity: 0.14; } }
+    .ch-hi { transform-box: fill-box; transform-origin: center; animation: cipherShimmer 4s ease-in-out infinite; }
+    .ch-d0 { animation-delay: 0s; }
+    .ch-d1 { animation-delay: 0.7s; }
+    .ch-d2 { animation-delay: 1.4s; }
+    .ch-d3 { animation-delay: 2.1s; }
+    .dot-halo { transform-box: fill-box; transform-origin: center; animation: haloBreath 2.4s ease-in-out infinite; }
+  ]]></style>
+  <defs>
+    
+    <linearGradient id="sec-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="100%" stop-color="#08090C"/>
+    </linearGradient>
+    <linearGradient id="sec-border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B404D"/>
+      <stop offset="35%" stop-color="#1C1F26"/>
+      <stop offset="100%" stop-color="#14161B"/>
+    </linearGradient>
+    <radialGradient id="sec-spot" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sec-sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sec-clip">
+      <rect x="0.5" y="0.5" width="455" height="165" rx="12"/>
+    </clipPath>
+  </defs>
+  
+  <rect x="0.5" y="0.5" width="455" height="165" rx="12" fill="url(#sec-bg)"/>
+  <g clip-path="url(#sec-clip)">
+    <rect x="0" y="0" width="456" height="166" fill="url(#sec-spot)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="455" height="165" rx="12" fill="none" stroke="url(#sec-border)" stroke-width="1"/>
+  <line x1="1" y1="36.5" x2="455" y2="36.5" stroke="#1A1D24" stroke-width="1"/>
+  <text x="22" y="22" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#6B7280">04 / SECURITY</text>
+  <rect x="353.0" y="8.5" width="81" height="20" rx="10" fill="#101218" stroke="#1E222B" stroke-width="1"/>
+  <circle cx="364.0" cy="18.5" r="5" fill="#D4D4D8" fill-opacity="0.16" class="dot-halo"/>
+  <circle cx="364.0" cy="18.5" r="2.5" fill="#D4D4D8"/>
+  <text x="373.0" y="21.6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.12em" fill="#D4D4D8">RELEASED</text>
+
+  <text x="22" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.025em" fill="#FAFAFA">BLOGIN &amp; AntiXag</text>
+  <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9CA3AF">2FA/AES-GCM auth &amp; packet</text>
+  <text x="22" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9CA3AF">anti-X-ray protection.</text>
+  <text x="22" y="145" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.08em" fill="#6B7280">JAVA · AES-GCM ·</text>
+  <g transform="translate(129.0,136.8) scale(0.5625)"><path d="M8 1.2l2.06 4.18 4.61.67-3.34 3.25.79 4.59L8 11.72 3.88 13.89l.79-4.59L1.33 6.05l4.61-.67L8 1.2z" fill="#D4D4D8"/></g><text x="141" y="145" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#FAFAFA">1</text>
+
+  <rect x="265" y="53" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="275.5" y="67" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">0</text><rect x="286" y="53" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="296.5" y="67" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">F</text><rect x="307" y="53" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="317.5" y="67" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d2">A</text><rect x="328" y="53" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="338.5" y="67" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d3">E</text><rect x="349" y="53" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="359.5" y="67" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d0">S</text><rect x="370" y="53" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="380.5" y="67" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d1">2</text><rect x="391" y="53" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="401.5" y="67" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d2">5</text><rect x="412" y="53" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="422.5" y="67" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d3">6</text><rect x="265" y="74" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="275.5" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">7</text><rect x="286" y="74" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="296.5" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">C</text><rect x="307" y="74" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="317.5" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d3">2</text><rect x="328" y="74" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="338.5" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d0">F</text><rect x="349" y="74" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="359.5" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d1">A</text><rect x="370" y="74" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="380.5" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">9</text><rect x="391" y="74" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="401.5" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">B</text><rect x="412" y="74" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="422.5" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">1</text><rect x="265" y="95" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="275.5" y="109" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">E</text><rect x="286" y="95" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="296.5" y="109" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">4</text><rect x="307" y="95" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="317.5" y="109" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d0">X</text><rect x="328" y="95" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="338.5" y="109" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d1">R</text><rect x="349" y="95" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="359.5" y="109" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d2">A</text><rect x="370" y="95" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="380.5" y="109" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d3">Y</text><rect x="391" y="95" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="401.5" y="109" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">0</text><rect x="412" y="95" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="422.5" y="109" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">D</text><rect x="265" y="116" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="275.5" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">3</text><rect x="286" y="116" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="296.5" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">9</text><rect x="307" y="116" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="317.5" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">1</text><rect x="328" y="116" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="338.5" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d2">G</text><rect x="349" y="116" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="359.5" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d3">C</text><rect x="370" y="116" width="21" height="21" fill="#11141B" stroke="#171A21" stroke-width="1"/>
+  <text x="380.5" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#FAFAFA" class="ch-hi ch-d0">M</text><rect x="391" y="116" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="401.5" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">8</text><rect x="412" y="116" width="21" height="21" fill="#090A0E" stroke="#171A21" stroke-width="1"/>
+  <text x="422.5" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="400" fill="#3F4554" class="ch-dim">A</text>
+</svg>

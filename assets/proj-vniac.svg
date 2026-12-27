@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="166" viewBox="0 0 496 166" role="img" aria-label="VNIAC">
+  <style><![CDATA[
+    @keyframes vniacSheen {
+      0%, 20% { transform: translateX(-180px); opacity: 0; }
+      28% { opacity: 1; }
+      62% { transform: translateX(560px); opacity: 1; }
+      70%, 100% { transform: translateX(560px); opacity: 0; }
+    }
+    @keyframes pktWave { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -120; } }
+    @keyframes scanBar { 0% { transform: translateX(0px); opacity: 0; } 12% { opacity: 0.75; } 88% { opacity: 0.75; } 100% { transform: translateX(188px); opacity: 0; } }
+    @keyframes haloBreath { 0%, 100% { transform: scale(0.92); opacity: 0.75; } 50% { transform: scale(1.45); opacity: 0.12; } }
+    .vniac-sheen { transform-box: fill-box; transform-origin: center; animation: vniacSheen 11s ease-in-out infinite 1s; }
+    .pkt-flow { stroke-dasharray: 64 56; transform-box: fill-box; transform-origin: center; animation: pktWave 3.2s linear infinite; }
+    .scan-cur { transform-box: fill-box; transform-origin: center; animation: scanBar 3.2s linear infinite; }
+    .dot-halo { transform-box: fill-box; transform-origin: center; animation: haloBreath 2.4s ease-in-out infinite; }
+  ]]></style>
+  <defs>
+    
+    <linearGradient id="vniac-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="100%" stop-color="#08090C"/>
+    </linearGradient>
+    <linearGradient id="vniac-border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B404D"/>
+      <stop offset="35%" stop-color="#1C1F26"/>
+      <stop offset="100%" stop-color="#14161B"/>
+    </linearGradient>
+    <radialGradient id="vniac-spot" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vniac-sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="vniac-clip">
+      <rect x="0.5" y="0.5" width="495" height="165" rx="12"/>
+    </clipPath>
+    <linearGradient id="vniac-wg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4B5263"/>
+      <stop offset="50%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#8E96A8"/>
+    </linearGradient>
+    <clipPath id="vniac-scope">
+      <rect x="274" y="52" width="200" height="84" rx="6"/>
+    </clipPath>
+  </defs>
+  
+  <rect x="0.5" y="0.5" width="495" height="165" rx="12" fill="url(#vniac-bg)"/>
+  <g clip-path="url(#vniac-clip)">
+    <rect x="0" y="0" width="496" height="166" fill="url(#vniac-spot)"/>
+    <g class="vniac-sheen">
+      <polygon points="0,0 119,0 49,166 -70,166" fill="url(#vniac-sheen-grad)"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="495" height="165" rx="12" fill="none" stroke="url(#vniac-border)" stroke-width="1"/>
+  <line x1="1" y1="36.5" x2="495" y2="36.5" stroke="#1A1D24" stroke-width="1"/>
+  <text x="22" y="22" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.14em" fill="#6B7280">01 / ANTI-CHEAT</text>
+  <rect x="406.0" y="8.5" width="68" height="20" rx="10" fill="#101218" stroke="#1E222B" stroke-width="1"/>
+  <circle cx="417.0" cy="18.5" r="5" fill="#22C55E" fill-opacity="0.25" class="dot-halo"/>
+  <circle cx="417.0" cy="18.5" r="2.5" fill="#22C55E"/>
+  <text x="426.0" y="21.6" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.12em" fill="#D4D4D8">ACTIVE</text>
+
+  <text x="22" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.025em" fill="#FAFAFA">VNIAC</text>
+  <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9CA3AF">Server-side packet anti-cheat for</text>
+  <text x="22" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9CA3AF">Paper 1.21.x. Zero movement checks.</text>
+  <text x="22" y="145" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.08em" fill="#6B7280">JAVA · 0MS OVERHEAD</text>
+  
+
+  <rect x="274.5" y="52.5" width="199" height="83" rx="6" fill="#07080B" stroke="#1A1D24" stroke-width="1"/>
+  <g clip-path="url(#vniac-scope)">
+    <line x1="274" y1="66" x2="474" y2="66" stroke="#14161C" stroke-width="1"/><line x1="274" y1="80" x2="474" y2="80" stroke="#14161C" stroke-width="1"/><line x1="274" y1="94" x2="474" y2="94" stroke="#14161C" stroke-width="1"/><line x1="274" y1="108" x2="474" y2="108" stroke="#14161C" stroke-width="1"/><line x1="274" y1="122" x2="474" y2="122" stroke="#14161C" stroke-width="1"/><line x1="299" y1="52" x2="299" y2="136" stroke="#14161C" stroke-width="1"/><line x1="324" y1="52" x2="324" y2="136" stroke="#14161C" stroke-width="1"/><line x1="349" y1="52" x2="349" y2="136" stroke="#14161C" stroke-width="1"/><line x1="374" y1="52" x2="374" y2="136" stroke="#14161C" stroke-width="1"/><line x1="399" y1="52" x2="399" y2="136" stroke="#14161C" stroke-width="1"/><line x1="424" y1="52" x2="424" y2="136" stroke="#14161C" stroke-width="1"/><line x1="449" y1="52" x2="449" y2="136" stroke="#14161C" stroke-width="1"/>
+    <path d="M282.0,94.00 L283.8,94.52 L285.7,95.60 L287.5,96.91 L289.4,98.17 L291.2,99.15 L293.0,99.72 L294.9,99.85 L296.7,99.58 L298.6,99.05 L300.4,98.38 L302.2,97.64 L304.1,96.85 L305.9,95.96 L307.8,94.84 L309.6,93.36 L311.4,91.41 L313.3,89.00 L315.1,86.27 L317.0,83.48 L318.8,81.00 L320.6,79.24 L322.5,78.56 L324.3,79.20 L326.2,81.22 L328.0,84.47 L329.8,88.60 L331.7,93.16 L333.5,97.62 L335.4,101.52 L337.2,104.55 L339.0,106.54 L340.9,107.56 L342.7,107.80 L344.6,107.54 L346.4,107.04 L348.2,106.49 L350.1,105.93 L351.9,105.26 L353.8,104.23 L355.6,102.57 L357.4,100.04 L359.3,96.55 L361.1,92.18 L363.0,87.23 L364.8,82.20 L366.6,77.67 L368.5,74.23 L370.3,72.34 L372.2,72.26 L374.0,73.99 L375.8,77.29 L377.7,81.67 L379.5,86.56 L381.4,91.39 L383.2,95.69 L385.0,99.16 L386.9,101.73 L388.7,103.51 L390.6,104.73 L392.4,105.67 L394.2,106.53 L396.1,107.41 L397.9,108.23 L399.8,108.76 L401.6,108.73 L403.4,107.80 L405.3,105.79 L407.1,102.64 L409.0,98.50 L410.8,93.74 L412.6,88.84 L414.5,84.35 L416.3,80.78 L418.2,78.49 L420.0,77.65 L421.8,78.20 L423.7,79.91 L425.5,82.40 L427.4,85.24 L429.2,88.06 L431.0,90.57 L432.9,92.65 L434.7,94.29 L436.6,95.60 L438.4,96.73 L440.2,97.80 L442.1,98.89 L443.9,99.96 L445.8,100.89 L447.6,101.53 L449.4,101.70 L451.3,101.32 L453.1,100.35 L455.0,98.92 L456.8,97.23 L458.6,95.54 L460.5,94.14 L462.3,93.26 L464.2,93.08 L466.0,94.00" fill="none" stroke="#272B36" stroke-width="1.15" stroke-linecap="round"/>
+    <path d="M282.0,94.00 L283.8,94.52 L285.7,95.60 L287.5,96.91 L289.4,98.17 L291.2,99.15 L293.0,99.72 L294.9,99.85 L296.7,99.58 L298.6,99.05 L300.4,98.38 L302.2,97.64 L304.1,96.85 L305.9,95.96 L307.8,94.84 L309.6,93.36 L311.4,91.41 L313.3,89.00 L315.1,86.27 L317.0,83.48 L318.8,81.00 L320.6,79.24 L322.5,78.56 L324.3,79.20 L326.2,81.22 L328.0,84.47 L329.8,88.60 L331.7,93.16 L333.5,97.62 L335.4,101.52 L337.2,104.55 L339.0,106.54 L340.9,107.56 L342.7,107.80 L344.6,107.54 L346.4,107.04 L348.2,106.49 L350.1,105.93 L351.9,105.26 L353.8,104.23 L355.6,102.57 L357.4,100.04 L359.3,96.55 L361.1,92.18 L363.0,87.23 L364.8,82.20 L366.6,77.67 L368.5,74.23 L370.3,72.34 L372.2,72.26 L374.0,73.99 L375.8,77.29 L377.7,81.67 L379.5,86.56 L381.4,91.39 L383.2,95.69 L385.0,99.16 L386.9,101.73 L388.7,103.51 L390.6,104.73 L392.4,105.67 L394.2,106.53 L396.1,107.41 L397.9,108.23 L399.8,108.76 L401.6,108.73 L403.4,107.80 L405.3,105.79 L407.1,102.64 L409.0,98.50 L410.8,93.74 L412.6,88.84 L414.5,84.35 L416.3,80.78 L418.2,78.49 L420.0,77.65 L421.8,78.20 L423.7,79.91 L425.5,82.40 L427.4,85.24 L429.2,88.06 L431.0,90.57 L432.9,92.65 L434.7,94.29 L436.6,95.60 L438.4,96.73 L440.2,97.80 L442.1,98.89 L443.9,99.96 L445.8,100.89 L447.6,101.53 L449.4,101.70 L451.3,101.32 L453.1,100.35 L455.0,98.92 L456.8,97.23 L458.6,95.54 L460.5,94.14 L462.3,93.26 L464.2,93.08 L466.0,94.00" fill="none" stroke="url(#vniac-wg)" stroke-width="1.5" stroke-linecap="round" class="pkt-flow"/>
+    <g class="scan-cur">
+      <line x1="280" y1="52" x2="280" y2="136" stroke="#FAFAFA" stroke-opacity="0.24" stroke-width="1"/>
+      <circle cx="280" cy="94" r="2.2" fill="#FAFAFA"/>
+    </g>
+  </g>
+  <text x="466" y="64" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7.5" letter-spacing="0.1em" fill="#4B5563">PKT // 20HZ</text>
+</svg>
