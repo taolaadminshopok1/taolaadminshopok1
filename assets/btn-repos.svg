@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="44" viewBox="0 0 220 44" role="img" aria-label="All Repositories">
+  <defs>
+    <linearGradient id="btn-repos-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="219" height="43" rx="22" fill="#FAFAFA"/>
+  <rect x="0.5" y="0.5" width="219" height="43" rx="22" fill="url(#btn-repos-sheen)"/>
+  <rect x="0.5" y="0.5" width="219" height="43" rx="22" fill="none" stroke="#FAFAFA" stroke-width="1"/>
+  <g transform="translate(51.6,15) scale(0.5833)" fill="none" stroke="#09090B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></g>
+  <text x="73.6" y="26.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#09090B">All Repositories</text>
+</svg>

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="345" viewBox="0 0 840 345" role="img" aria-label="GitHub activity telemetry">
+  
+  <defs>
+    <linearGradient id="tel-glass-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="38%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tel-tile-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tel-featured-glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    
+    
+  </defs>
+  <defs>
+    <clipPath id="tel-lang-clip">
+      <rect x="22" y="240" width="796" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="344" rx="18" fill="#111114"/>
+  <rect x="0.5" y="0.5" width="839" height="344" rx="18" fill="url(#tel-glass-top)"/>
+  <line x1="18" y1="1.2" x2="822" y2="1.2" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="344" rx="18" fill="none" stroke="#27272A" stroke-width="1"/>
+
+  <g transform="translate(22,16.5) scale(0.6667)" fill="none" stroke="#FAFAFA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></g>
+  <text x="45" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#FAFAFA">GitHub Activity</text>
+
+  <rect x="716" y="13" width="102" height="22" rx="11" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <circle cx="729" cy="24" r="3" fill="#A1A1AA"/>
+  <text x="738" y="27.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="500" fill="#71717A">Auto-synced</text>
+
+  <line x1="22" y1="48" x2="818" y2="48" stroke="#27272A" stroke-width="1"/>
+
+  
+  <g>
+    <rect x="22" y="60" width="204" height="69" rx="11" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+    <rect x="23" y="61" width="202" height="67" rx="10" fill="url(#tel-tile-glass)"/>
+    <g transform="translate(36,74) scale(0.5833)" fill="none" stroke="#A1A1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></g>
+    <text x="56" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Stars Earned</text>
+    <text x="36" y="114" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" fill="#FAFAFA">2</text>
+  </g>
+  <g>
+    <rect x="238" y="60" width="204" height="69" rx="11" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+    <rect x="239" y="61" width="202" height="67" rx="10" fill="url(#tel-tile-glass)"/>
+    <g transform="translate(252,74) scale(0.5833)" fill="none" stroke="#A1A1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><line x1="3" x2="9" y1="12" y2="12"/><line x1="15" x2="21" y1="12" y2="12"/></g>
+    <text x="272" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Commits This Year</text>
+    <text x="252" y="114" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" fill="#FAFAFA">4</text>
+  </g>
+  <g>
+    <rect x="22" y="141" width="204" height="69" rx="11" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+    <rect x="23" y="142" width="202" height="67" rx="10" fill="url(#tel-tile-glass)"/>
+    <g transform="translate(36,155) scale(0.5833)" fill="none" stroke="#A1A1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></g>
+    <text x="56" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Public Repos</text>
+    <text x="36" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" fill="#FAFAFA">7</text>
+  </g>
+  <g>
+    <rect x="238" y="141" width="204" height="69" rx="11" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+    <rect x="239" y="142" width="202" height="67" rx="10" fill="url(#tel-tile-glass)"/>
+    <g transform="translate(252,155) scale(0.5833)" fill="none" stroke="#A1A1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></g>
+    <text x="272" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Followers</text>
+    <text x="252" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="700" fill="#FAFAFA">0</text>
+  </g>
+
+  <rect x="454" y="60" width="364" height="150" rx="11" fill="#141418" stroke="#27272A" stroke-width="1"/>
+  <text x="470" y="77" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.4" fill="#A1A1AA">Last 21 days</text>
+  <text x="802" y="77" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#71717A">7 total</text>
+  <text x="492" y="92" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#71717A">S</text><text x="540" y="92" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#71717A">M</text><text x="588" y="92" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#71717A">T</text><text x="636" y="92" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#71717A">W</text><text x="684" y="92" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#71717A">T</text><text x="732" y="92" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#71717A">F</text><text x="780" y="92" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#71717A">S</text>
+  <rect x="519" y="99" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="540" y="112.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">7</text>
+  <rect x="567" y="99" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="588" y="112.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">8</text>
+  <rect x="615" y="99" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="636" y="112.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">9</text>
+  <rect x="663" y="99" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="684" y="112.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">10</text>
+  <rect x="711" y="99" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="732" y="112.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">11</text>
+  <rect x="759" y="99" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="780" y="112.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">12</text>
+  <rect x="471" y="124" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="492" y="137.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">13</text>
+  <rect x="519" y="124" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="540" y="137.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">14</text>
+  <rect x="567" y="124" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="588" y="137.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">15</text>
+  <rect x="615" y="124" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="636" y="137.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">16</text>
+  <rect x="663" y="124" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="684" y="137.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">17</text>
+  <rect x="711" y="124" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="732" y="137.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">18</text>
+  <rect x="759" y="124" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="780" y="137.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">19</text>
+  <rect x="471" y="149" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="492" y="162.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">20</text>
+  <rect x="519" y="149" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="540" y="162.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">21</text>
+  <rect x="567" y="149" width="42" height="21" rx="5" fill="#FAFAFA" stroke="#FAFAFA" stroke-width="1"/>
+  <text x="588" y="162.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#09090B">22</text>
+  <rect x="615" y="149" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="636" y="162.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">23</text>
+  <rect x="663" y="149" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="684" y="162.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">24</text>
+  <rect x="711" y="149" width="42" height="21" rx="5" fill="#FAFAFA" stroke="#FAFAFA" stroke-width="1"/>
+  <text x="732" y="162.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700" fill="#09090B">25</text>
+  <rect x="759" y="149" width="42" height="21" rx="5" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+  <text x="780" y="162.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#71717A">26</text>
+  <rect x="471" y="174" width="42" height="21" rx="5" fill="#18181C" stroke="#52525B" stroke-width="1"/>
+  <text x="492" y="187.8" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="500" fill="#A1A1AA">27</text>
+
+  <text x="22" y="232" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.4" fill="#A1A1AA">Languages across repositories</text>
+  <text x="818" y="232" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#71717A">REST live</text>
+  <rect x="22" y="240" width="796" height="10" rx="5" fill="#1F1F23" stroke="#27272A" stroke-width="1"/>
+  <g clip-path="url(#tel-lang-clip)">
+    <rect x="22" y="240" width="792" height="10" fill="#FAFAFA"/><rect x="814" y="240" width="4" height="10" fill="#D4D4D8"/>
+  </g>
+  <rect x="22" y="259" width="8" height="8" rx="2" fill="#FAFAFA"/>
+  <text x="35" y="266.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#A1A1AA">Java <tspan fill="#71717A">99.5%</tspan></text>
+  <rect x="116" y="259" width="8" height="8" rx="2" fill="#D4D4D8"/>
+  <text x="129" y="266.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" fill="#A1A1AA">PowerShell <tspan fill="#71717A">0.5%</tspan></text>
+
+  <g>
+    <rect x="22.5" y="280.5" width="391" height="47" rx="11" fill="#1C1C21"/>
+    <rect x="22.5" y="280.5" width="391" height="47" rx="11" fill="url(#tel-featured-glass)"/>
+    <line x1="36" y1="281.2" x2="400" y2="281.2" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <rect x="22.5" y="280.5" width="391" height="47" rx="11" fill="none" stroke="#52525B" stroke-width="1"/>
+    <rect x="34" y="289" width="30" height="30" rx="8" fill="#111114" stroke="#3F3F46" stroke-width="1"/>
+    <g transform="translate(41.5,296.5) scale(0.6250)" fill="none" stroke="#FAFAFA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></g>
+    <text x="74" y="300" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#A1A1AA">CURRENT STREAK</text>
+    <text x="74" y="315" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#71717A">Streak · Active days</text>
+    <text x="398" y="310" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" font-weight="700" fill="#FAFAFA">1 day</text>
+  </g>
+
+  <g>
+    <rect x="426.5" y="280.5" width="391" height="47" rx="11" fill="#141418"/>
+    <rect x="426.5" y="280.5" width="391" height="47" rx="11" fill="url(#tel-tile-glass)"/>
+    <rect x="426.5" y="280.5" width="391" height="47" rx="11" fill="none" stroke="#27272A" stroke-width="1"/>
+    <rect x="438" y="289" width="30" height="30" rx="8" fill="#18181C" stroke="#27272A" stroke-width="1"/>
+    <g transform="translate(445.5,296.5) scale(0.6250)" fill="none" stroke="#A1A1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></g>
+    <text x="478" y="300" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#71717A">LONGEST STREAK</text>
+    <text x="478" y="315" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#52525B">Personal record</text>
+    <text x="802" y="310" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" font-weight="700" fill="#E4E4E7">1 day</text>
+  </g>
+</svg>
