@@ -88,13 +88,13 @@
   <rect x="242.0" y="179.5" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
   <rect x="296.5" y="179.5" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
   <rect x="351.0" y="179.5" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="24.0" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="78.5" y="201.0" width="49" height="16.5" rx="3" fill="#FAFAFA" stroke="#FAFAFA" stroke-width="1"/>
+  <rect x="24.0" y="201.0" width="49" height="16.5" rx="3" fill="#FAFAFA" stroke="#FAFAFA" stroke-width="1"/>
+  <rect x="78.5" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
   <rect x="133.0" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="187.5" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="242.0" y="201.0" width="49" height="16.5" rx="3" fill="#4B5263" stroke="#4B5263" stroke-width="1"/>
-  <rect x="296.5" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="349.5" y="199.5" width="52" height="19.5" rx="4.5" fill="none" stroke="#FAFAFA" stroke-width="1" class="cell-pulse"/><rect x="351.0" y="201.0" width="49" height="16.5" rx="3" fill="#8E96A8" stroke="#8E96A8" stroke-width="1"/>
+  <rect x="187.5" y="201.0" width="49" height="16.5" rx="3" fill="#4B5263" stroke="#4B5263" stroke-width="1"/>
+  <rect x="242.0" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
+  <rect x="295.0" y="199.5" width="52" height="19.5" rx="4.5" fill="none" stroke="#FAFAFA" stroke-width="1" class="cell-pulse"/><rect x="296.5" y="201.0" width="49" height="16.5" rx="3" fill="#8E96A8" stroke="#8E96A8" stroke-width="1"/>
+  <rect x="351.0" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
 
   <text x="444" y="148" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#6B7280">LANGUAGES</text>
   <text x="816" y="148" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="0.1em" fill="#4B5563">GRAPHQL</text>
