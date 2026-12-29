@@ -65,7 +65,7 @@
 
   <text x="105" y="86" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="30" font-weight="700" fill="#FAFAFA">2</text>
   <text x="105" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#6B7280">STARS</text>
-  <text x="315" y="86" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="30" font-weight="700" fill="#FAFAFA">31</text>
+  <text x="315" y="86" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="30" font-weight="700" fill="#FAFAFA">35</text>
   <text x="315" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#6B7280">COMMITS</text>
   <text x="525" y="86" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="30" font-weight="700" fill="#FAFAFA">8</text>
   <text x="525" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#6B7280">REPOS</text>
@@ -73,7 +73,7 @@
   <text x="735" y="108" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#6B7280">STREAK</text>
 
   <text x="24" y="148" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#6B7280">LAST 21 DAYS</text>
-  <text x="398" y="148" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="0.1em" fill="#4B5563">20 EVENTS</text>
+  <text x="398" y="148" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="0.1em" fill="#4B5563">24 EVENTS</text>
   <rect x="24.0" y="158.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
   <rect x="78.5" y="158.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
   <rect x="133.0" y="158.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
@@ -87,29 +87,29 @@
   <rect x="187.5" y="179.5" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
   <rect x="242.0" y="179.5" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
   <rect x="296.5" y="179.5" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="351.0" y="179.5" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="24.0" y="201.0" width="49" height="16.5" rx="3" fill="#FAFAFA" stroke="#FAFAFA" stroke-width="1"/>
+  <rect x="351.0" y="179.5" width="49" height="16.5" rx="3" fill="#FAFAFA" stroke="#FAFAFA" stroke-width="1"/>
+  <rect x="24.0" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
   <rect x="78.5" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="133.0" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="187.5" y="201.0" width="49" height="16.5" rx="3" fill="#4B5263" stroke="#4B5263" stroke-width="1"/>
-  <rect x="242.0" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
-  <rect x="296.5" y="201.0" width="49" height="16.5" rx="3" fill="#8E96A8" stroke="#8E96A8" stroke-width="1"/>
-  <rect x="349.5" y="199.5" width="52" height="19.5" rx="4.5" fill="none" stroke="#FAFAFA" stroke-width="1" class="cell-pulse"/><rect x="351.0" y="201.0" width="49" height="16.5" rx="3" fill="#4B5263" stroke="#4B5263" stroke-width="1"/>
+  <rect x="133.0" y="201.0" width="49" height="16.5" rx="3" fill="#4B5263" stroke="#4B5263" stroke-width="1"/>
+  <rect x="187.5" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
+  <rect x="242.0" y="201.0" width="49" height="16.5" rx="3" fill="#8E96A8" stroke="#8E96A8" stroke-width="1"/>
+  <rect x="295.0" y="199.5" width="52" height="19.5" rx="4.5" fill="none" stroke="#FAFAFA" stroke-width="1" class="cell-pulse"/><rect x="296.5" y="201.0" width="49" height="16.5" rx="3" fill="#FAFAFA" stroke="#FAFAFA" stroke-width="1"/>
+  <rect x="351.0" y="201.0" width="49" height="16.5" rx="3" fill="#14161C" stroke="#1C1F26" stroke-width="1"/>
 
   <text x="444" y="148" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.14em" fill="#6B7280">LANGUAGES</text>
   <text x="816" y="148" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" letter-spacing="0.1em" fill="#4B5563">GRAPHQL</text>
   <rect x="444" y="164" width="372" height="7" rx="3.5" fill="#14161C"/>
   <g clip-path="url(#tel-bar-clip)">
-    <rect x="444" y="164" width="322" height="7" fill="#FAFAFA"/><rect x="766" y="164" width="38" height="7" fill="#B4BAC7"/><rect x="804" y="164" width="10" height="7" fill="#7A8294"/><rect x="814" y="164" width="4" height="7" fill="#4B5263"/><rect x="818" y="164" width="2" height="7" fill="#272B36"/>
+    <rect x="444" y="164" width="323" height="7" fill="#FAFAFA"/><rect x="767" y="164" width="36" height="7" fill="#B4BAC7"/><rect x="803" y="164" width="10" height="7" fill="#7A8294"/><rect x="813" y="164" width="4" height="7" fill="#4B5263"/><rect x="817" y="164" width="2" height="7" fill="#272B36"/>
   </g>
   <rect x="444" y="189" width="6" height="6" rx="1.5" fill="#FAFAFA"/>
-  <text x="456" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9CA3AF">Java <tspan fill="#FAFAFA">86.5%</tspan></text>
+  <text x="456" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9CA3AF">Java <tspan fill="#FAFAFA">86.9%</tspan></text>
   <rect x="569" y="189" width="6" height="6" rx="1.5" fill="#B4BAC7"/>
-  <text x="581" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9CA3AF">TypeScript <tspan fill="#FAFAFA">10.1%</tspan></text>
+  <text x="581" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9CA3AF">TypeScript <tspan fill="#FAFAFA">9.6%</tspan></text>
   <rect x="694" y="189" width="6" height="6" rx="1.5" fill="#7A8294"/>
   <text x="706" y="195" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9CA3AF">JavaScript <tspan fill="#FAFAFA">2.6%</tspan></text>
   <rect x="444" y="210" width="6" height="6" rx="1.5" fill="#4B5263"/>
   <text x="456" y="216" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9CA3AF">PowerShell <tspan fill="#FAFAFA">0.5%</tspan></text>
   <rect x="569" y="210" width="6" height="6" rx="1.5" fill="#272B36"/>
-  <text x="581" y="216" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9CA3AF">CSS <tspan fill="#FAFAFA">0.2%</tspan></text>
+  <text x="581" y="216" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9CA3AF">CSS <tspan fill="#FAFAFA">0.3%</tspan></text>
 </svg>
